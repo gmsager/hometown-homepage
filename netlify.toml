@@ -1,0 +1,4 @@
+# Plain HTML/CSS site: there is no build step, so no build command is set.
+# The files in this folder are published as they are.
+[build]
+  publish = "hometown-homepage"
