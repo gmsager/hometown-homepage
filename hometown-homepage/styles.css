@@ -1,0 +1,57 @@
+body { 
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.hero {
+    background-image: url(images/rc_background.webp);
+    background-size: cover;
+    margin: 0; 
+    padding: 50px 0px; 
+    min-height: 50vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h2, h3, h4 {
+    margin: 20px 0; 
+    text-align: center;
+    color:  #222222; 
+}
+
+.activities {
+    display: flex; 
+    justify-content: space-around;
+    text-align: center;
+    margin: 50px 30px;
+}
+
+.activity-1, .activity-2, .activity-3 {
+    flex: 1; 
+}
+
+.img {
+    display: block; 
+    margin: 0 auto; 
+    height: 150px; 
+    width: 150px; 
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#avatar {
+    height: 150px; 
+    width: 150px; 
+    border-radius: 50%;
+}
+
+.footer {
+    display: flex; 
+    max-width: 300px; 
+    margin: 0 auto; 
+    padding: 20px; 
+    justify-content: space-around;
+    text-align: center;
+    background: linear-gradient(lightskyblue, white); 
+}
+
